@@ -2,6 +2,8 @@
 
 Hands-on lab files for the CKNE course.
 
+**Video:** https://youtu.be/4Ot1517Tdj0
+
 Save and restore iptables rules, inspect the restorable rules format, and prove
 that rules matched with packet counters.
 
