@@ -1,0 +1,3 @@
+# Local kubeconfig copies and logs
+.kubeconfig*
+*.log
